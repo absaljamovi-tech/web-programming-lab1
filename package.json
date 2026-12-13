@@ -1,0 +1,12 @@
+{
+  "name": "webapp-lab1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A one-page music website for the web application development lab",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

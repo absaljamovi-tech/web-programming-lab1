@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A small one-page website about the fictional band Northbound.">
+  <title>Northbound | Music for the road</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">NORTHBOUND<span>.</span></a>
+    <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#shows">Shows</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">INDEPENDENT MUSIC · RIGA</p>
+        <h1>Music for<br><em>the road.</em></h1>
+        <p class="hero-copy">Good songs, loud guitars, and the kind of nights you don't want to end.</p>
+        <a class="button" href="#shows">See upcoming shows <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="record"><div class="record-label">N<br><small>33 RPM</small></div></div>
+        <span class="art-caption">SIDE A — PLAY IT LOUD</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div><p class="eyebrow">01 / THE BAND</p><h2>A little about us.</h2></div>
+      <div>
+        <p>We're Northbound, a fictional band from Riga. We make music for long drives, late nights and friends who sing along even when they don't know the words.</p>
+        <p id="more-about" hidden>Our sound mixes indie rock with a little electronic music. This website is a demo project made for a university laboratory work.</p>
+        <button class="text-button" id="about-button" type="button" aria-expanded="false" aria-controls="more-about">Read more +</button>
+      </div>
+    </section>
+
+    <section class="section shows" id="shows">
+      <div class="section-title"><div><p class="eyebrow">02 / LIVE</p><h2>See you out there.</h2></div><p>Upcoming shows</p></div>
+      <ul class="show-list">
+        <li><span class="date">20 MAY</span><span><strong>Riga</strong><small>Demo venue · Latvia</small></span><button class="show-button" type="button" data-city="Riga">Details ↗</button></li>
+        <li><span class="date">04 JUN</span><span><strong>Tallinn</strong><small>Demo venue · Estonia</small></span><button class="show-button" type="button" data-city="Tallinn">Details ↗</button></li>
+        <li><span class="date">18 JUN</span><span><strong>Vilnius</strong><small>Demo venue · Lithuania</small></span><button class="show-button" type="button" data-city="Vilnius">Details ↗</button></li>
+      </ul>
+      <p class="demo-note">Fictional dates and venues for this demo website.</p>
+      <p id="show-message" class="message" aria-live="polite"></p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div><p class="eyebrow">03 / GET IN TOUCH</p><h2>Say hello.</h2><p>Have a question? Leave us a note.</p></div>
+      <form id="contact-form">
+        <label for="name">Your name</label>
+        <input id="name" name="name" required placeholder="Alex">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="3" required placeholder="Write something..."></textarea>
+        <button class="button" type="submit">Send message ↗</button>
+        <p id="form-message" class="message" aria-live="polite"></p>
+        <p class="demo-note">Demo form: messages are not sent or stored.</p>
+      </form>
+    </section>
+  </main>
+  <footer><span>NORTHBOUND<span class="accent">.</span></span><span>Made for Web Application Development · Lab 1</span></footer>
+</body>
+</html>
